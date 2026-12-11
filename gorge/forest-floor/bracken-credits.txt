@@ -1,0 +1,11 @@
+Decaying Logs on the Forest Floor by John Toeppen
+https://sketchfab.com/3d-models/decaying-logs-on-the-forest-floor-13efe215ea014ef9a92a7319f512d520
+
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Retrieved through the Allen Institute for AI's Objaverse archive. This adaptation crops the leaf bed and part of a decaying log, reduces the triangle count, fits its perimeter into the local terrain, and bakes the photographed colour and scanned surface normals into a single local texture chart.
+
+The buried perimeter blends with Forest Leaves 02 by Rob Tuytel, distributed under CC0 by Poly Haven.
+https://polyhaven.com/a/forest_leaves_02
+https://polyhaven.com/license

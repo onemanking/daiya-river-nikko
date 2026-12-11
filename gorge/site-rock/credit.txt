@@ -1,0 +1,11 @@
+Shinkyo right-bank bearing ledge
+
+The visible shoreline, bedding ledges, surface colour and photographic relief were reconstructed from the Shinkyo Sacred Bridge photograph by Kimon Berlin, 1 November 2013. The covered top, reverse and submerged foot are modeled. The reconstruction, including its adapted textures and geometry, is distributed under CC BY-SA 2.0.
+
+Original photograph
+https://commons.wikimedia.org/wiki/File:Shinkyo_Sacred_Bridge_(11284693104).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Rock Face 04 by Poly Haven provides mineral and fracture detail on the metre-scaled surface. CC0.
+https://polyhaven.com/a/rock_face_04
+https://polyhaven.com/license

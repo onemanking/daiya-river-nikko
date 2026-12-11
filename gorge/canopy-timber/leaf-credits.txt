@@ -1,0 +1,6 @@
+Individual broadleaf blades use Shrub 04 by Rico Cilliers, CC0.
+https://polyhaven.com/a/shrub_04
+
+Four isolated blades were cropped from the 4K diffuse, opacity, OpenGL normal
+and roughness maps. The tangent normals were rotated into each new UV chart.
+The surface atlas stores the measured roughness in alpha.

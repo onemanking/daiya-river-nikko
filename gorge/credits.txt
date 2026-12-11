@@ -1,0 +1,210 @@
+River Level · Asset credits
+
+Upper river bend. The rock and woodland scans were simplified, registered to the
+slopes, and embedded along their measured boundaries. Forest Floor and Forest
+Stump by stuff scanner and Ground moss forest square 8k by 3dhdscan are CC BY 4.0.
+https://sketchfab.com/3d-models/b004fae3762c4376a215deb14dd3c30a
+https://sketchfab.com/3d-models/5b936d57b3494ba1b3563515368e260d
+https://sketchfab.com/3d-models/73f130b555d64befb727a6a89047de4d
+https://creativecommons.org/licenses/by/4.0/
+The four Poly Haven scans are Rock Face 01 and 02 by Dario Barresi, Coast Land
+Rocks 03 by Rob Tuytel and Rico Cilliers, and Coast Rocks 05 by Rob Tuytel. CC0.
+https://polyhaven.com/a/coast_rocks_05
+
+The gravel at the downstream toe of the main riffle uses “Big Rocks ground” by xtremederpie, CC BY 4.0. The river stones and their bedding were photographed together. The scan was scaled, embedded at the waterline and simplified with its original texture coordinates.
+https://sketchfab.com/3d-models/big-rocks-ground-031c365212854242a6f8571a867276db
+https://creativecommons.org/licenses/by/4.0/
+
+The main river riffle uses Coast Land Rocks 02 by Rob Tuytel and Rico Cilliers, Poly Haven, CC0. Its surveyed rocks and the gravel between them were rotated into the stream as one formation. The underwater perimeter was seated in the riverbed, the surface was simplified, and its native photographic colour and normals were retained.
+https://polyhaven.com/a/coast_land_rocks_02
+https://polyhaven.com/license
+
+East-bank basalt outcrop, moss, leaves and grass
+“FREE basalt stones - highpoly” by SPLEEN VISION, licensed under Creative Commons Attribution 4.0.
+https://sketchfab.com/3d-models/free-basalt-stones-highpoly-c0be6e3b890c4fe8aa2627a361cb9d5d
+https://creativecommons.org/licenses/by/4.0/
+Retrieved from the Allen Institute for AI's Objaverse archive. The mesh was simplified and fitted to this riverbank. The colour atlas and tangent-space surface normals were baked from the source scan.
+
+East-bank woodland floor, fallen branches, moss and soil
+Forest floor scan by v.klein, Creative Commons Attribution 4.0.
+https://sketchfab.com/3d-models/forest-floor-scan-0568e36ad32949fcb19bab1fb5347a00
+https://creativecommons.org/licenses/by/4.0/
+Retrieved from Objaverse. The usable scanned surface was cropped, its photographed light was balanced, and the perimeter was fitted into the bank.
+
+Opening bracken leaf bed
+“Decaying Logs on the Forest Floor” by John Toeppen, licensed under Creative Commons Attribution 4.0.
+https://sketchfab.com/3d-models/decaying-logs-on-the-forest-floor-13efe215ea014ef9a92a7319f512d520
+https://creativecommons.org/licenses/by/4.0/
+The leaf bed and decaying wood beneath the opening fern were cropped from the scan and fitted to the riverbank.
+
+The film and interactive river use four stereo field recordings. Forest and waterline perspectives were recorded in Iwami District, Tottori, Japan. All four recordings are CC0. Excerpts were trimmed, level matched and crossfaded for continuous playback.
+
+“Bridge over stream - Japan - Binaural” and “Birds, wind through bamboo and a little waterstream - Japan - Binaural” by tomasloos
+https://freesound.org/people/tomasloos/sounds/843511/
+https://freesound.org/people/tomasloos/sounds/843520/
+
+“Mountain River, Large 001.wav” by Auxide_Audio, recorded near rapids in Kananaskis, Alberta, Canada
+https://freesound.org/people/Auxide_Audio/sounds/588180/
+
+“Waterfall_Small” by Brikaro, recorded at a small waterfall draining onto rock
+https://freesound.org/people/Brikaro/sounds/855677/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The original bundled forest-stream sample was recorded at Muir Woods by the National Park Service, public domain.
+https://www.nps.gov/subjects/sound/sounds-stream.htm
+
+Namaqualand Boulder 05 — Dario Barresi and Jenelle van Heerden, CC0
+https://polyhaven.com/a/namaqualand_boulder_05
+
+Mossy Rock — Rob Tuytel, CC0. Measured rock material on the side channel.
+https://polyhaven.com/a/mossy_rock
+
+Cascade bank outcrops combine Coast Land Rocks 02 and 03 by Rob Tuytel and Rico Cilliers with Dario Barresi's Rock Face 01 and 02. The four CC0 scans supply the ledge and boulder surfaces. They were fitted to the banks and sampled into a continuous surface through the wet edges.
+https://polyhaven.com/a/rock_face_01
+https://polyhaven.com/a/rock_face_02
+https://polyhaven.com/a/coast_land_rocks_02
+https://polyhaven.com/a/coast_land_rocks_03
+Shinkyō bearing ledge — site photography and modeled surfaces. See the separate ledge credit.
+
+Time-varying whitewater material — derived from the U.S. National Park Service's public-domain Slow Motion Whitewater Triptych. The source footage was sampled for aeration and bubble detail. The river surface and flow are simulated locally.
+https://www.nps.gov/grca/learn/photosmultimedia/b-roll_hd12.htm
+
+Forest Ground 03 — Rob Tuytel, CC0
+https://polyhaven.com/a/forrest_ground_03
+
+Dead Tree Trunk 02 — Jenelle van Heerden and Rico Cilliers, CC0
+https://polyhaven.com/a/dead_tree_trunk_02
+Dry Branches Medium 01 — Rico Cilliers, CC0
+https://polyhaven.com/a/dry_branches_medium_01
+Weathered Brown Planks — Dimitrios Savva and Rico Cilliers, CC0
+https://polyhaven.com/a/weathered_brown_planks
+
+The following Poly Haven assets are licensed under Creative Commons CC0.
+License: https://polyhaven.com/license
+
+Rock and riverbed
+Boulder 01 — Rico Cilliers
+https://polyhaven.com/a/boulder_01
+Namaqualand Boulder 04 — Jenelle van Heerden
+https://polyhaven.com/a/namaqualand_boulder_04
+Rock Moss Set 02 — Kless Gyzen
+https://polyhaven.com/a/rock_moss_set_02
+Ganges River Pebbles — Amal Kumar
+https://polyhaven.com/a/ganges_river_pebbles
+
+Bridge piers
+Granite Tile 03 — Charlotte Baglioni
+https://polyhaven.com/a/granite_tile_03
+Granite Wall — Dimitrios Savva
+https://polyhaven.com/a/granite_wall
+The slab scan supplies mineral grain, surface normals, and roughness. Four
+patches inside rough-hewn blocks add chisel marks without masonry joints.
+Both materials are blended with the color of the photographed Nikko pier.
+
+Woodland
+Wild Grass Clump, tevy, CC0 1.0. Individual blades and seed-bearing stems were
+adapted into three autumn growth forms and planted in irregular riverbank colonies.
+https://tevy.dev/models/grass-clump
+Bark Brown 02 — Rob Tuytel, CC0
+https://polyhaven.com/a/bark_brown_02
+Three surveyed Pine Tree 01 trunks provide the upper boles and branch collars.
+The near-tree root collars follow basal sections of a mature Jacaranda Tree scan by
+Rico Cilliers, with guidance from Rob Tuytel. Their measured colour, normal,
+roughness and occlusion are fitted to the native-size pine bark and local bank.
+https://polyhaven.com/a/jacaranda_tree
+The furrowed bark scan adds mature surface detail at metre scale. The autumn
+copse uses individual leaves from Tree Small 02 on branching 3D crowns.
+Pine Bark — Dimitrios Savva
+https://polyhaven.com/a/pine_bark
+Forest Leaves 02 — Rob Tuytel
+https://polyhaven.com/a/forest_leaves_02
+Fir Tree 01 and Pine Tree 01 — photography by Rob Tuytel, modeling by Rico Cilliers
+https://polyhaven.com/a/fir_tree_01
+https://polyhaven.com/a/pine_tree_01
+The nearby firs and pines use the source scaffold limbs, measured shoot placements
+and locally projected needle geometry. The middle pine stands share a full 3D specimen.
+Two Fir Tree 01 crowns are captured in eight directions and five depths. The normal
+and light fields are derived from the source geometry; both woody skeletons are rendered in 3D.
+Shrub 04 — Rico Cilliers, CC0. The broadleaf materials use individual
+blades from the measured color, opacity, normal and roughness maps.
+https://polyhaven.com/a/shrub_04
+Tree Small 02 — Rico Cilliers
+https://polyhaven.com/a/tree_small_02
+Wild Rooibos Bush — photography by Jenelle van Heerden, modeling by James Ray Cock
+https://polyhaven.com/a/wild_rooibos_bush
+Grass Medium 01 — photography by Rob Tuytel, modeling by Rico Cilliers
+https://polyhaven.com/a/grass_medium_01
+Grass Medium 02 — Rico Cilliers
+https://polyhaven.com/a/grass_medium_02
+Fern 02 — scanning by Rob Tuytel, modeling by Rico Cilliers
+https://polyhaven.com/a/fern_02
+
+Sky
+Qwantani Late Afternoon (Pure Sky), photographed by Greg Zaal and processed by Jarod Guest. CC0.
+https://polyhaven.com/a/qwantani_late_afternoon_puresky
+The 4K radiance capture supplies the clouds, solar aureole and indirect light.
+The measured solar disc supplies the direct light. Both use the same linear exposure.
+
+Nikkō mountains
+Created by editing elevation tiles (Fundamental Geospatial Data Digital
+Elevation Model) and seamless aerial photographs from the Geospatial
+Information Authority of Japan. Both were resampled around Shinkyō Bridge.
+The display compresses distance and exaggerates vertical relief.
+https://maps.gsi.go.jp/development/ichiran.html
+https://www.gsi.go.jp/ENGLISH/page_e30286.html
+Alps Field — Andreas Mischok, CC0. A forested slope from this photograph
+supplies eye-level canopy detail on steep terrain.
+https://polyhaven.com/a/alps_field
+
+Photographic mountain and forest layers
+Mount Nantai photographed from Mount Hangetsu by To0mi1.
+https://commons.wikimedia.org/wiki/File:Japan,_Tochigi_-_Nikko_mount_Nantai_2016_2.jpg
+The cropped, masked and graded volcanic slope is licensed under CC BY 2.0.
+https://creativecommons.org/licenses/by/2.0/
+
+Akechidaira woodland from the stitched Nikkō panorama by Christophe Robin.
+https://commons.wikimedia.org/wiki/File:Japan,_Tochigi,_Nikko_-_lake_Chuzenji_Nantai_volcano_Kegon_falls_2012.jpg
+The cropped, masked woodland texture is licensed under CC BY-SA 2.0.
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Autumn Meadow, panoramic photography by Sergej Majboroda, CC0.
+https://polyhaven.com/a/autumn_meadow
+The isolated forest edge supplies deciduous woodland around the walkable
+valley. The three photographic layers are a scenic reconstruction with
+compressed distances. Their placement is not a survey of the bridge view.
+
+The wooded ridges use elevation, sunlight visibility and sky openings measured
+on the GSI grid before distance compression. Their crown groups are cropped
+from Sergej Majboroda's Autumn Meadow (CC0). The slope texture
+nikko-stands.webp is adapted from Christophe Robin's Akechidaira woodland
+photograph above and is licensed under CC BY-SA 2.0. Broad illumination was
+removed from the crop so native crown shadows can follow the surveyed relief.
+
+The rock scans were resized for the river channel and graded for wet granite.
+The nearest conifers have rooted trunks, individual branches, scanned bark and
+wind-animated needle sprays. Distant vegetation uses directional depth slices.
+The riparian grass, bracken and gravel use instanced three-dimensional meshes.
+
+The granite wall beneath the western bridge approach uses the photogrammetric
+scan “La Mare aux Sangliers” by Loïc Norgeot, captured in Huelgoat, France.
+A shoreline section was cropped, fitted to this scene, graded and given a
+repacked photo texture and estimated fine surface normals. CC BY 4.0.
+https://sketchfab.com/3d-models/la-mare-aux-sangliers-bdc814c85fd949b980c34df23e542d5d
+https://creativecommons.org/licenses/by/4.0/
+
+The river corridor uses adapted photogrammetry of stream banks, a redwood
+root-and-leaf apron, a conifer stand, deadfall and a cliff. All are CC BY 4.0.
+Stream by Paul (paul3uk)
+https://sketchfab.com/3d-models/stream-f285add7060941d39e135a2086158de9
+Scan of riverbed in a redwood forest by Sterling Crispin
+https://sketchfab.com/3d-models/scan-of-riverbed-in-a-redwood-forest-8fae45c22dd54882933c406d9354e22d
+Conifer Forest Scan by Per's Scan Collection
+https://sketchfab.com/3d-models/conifer-forest-scan-89f193fa863843288b5c15f5477ff3d3
+Decaying Logs on the Forest Floor by John Toeppen
+https://sketchfab.com/3d-models/decaying-logs-on-the-forest-floor-13efe215ea014ef9a92a7319f512d520
+Mossy Dead Tree On Forest Ground FREE by roxyjungle
+https://sketchfab.com/3d-models/mossy-dead-tree-on-forest-ground-free-917854fc26944f65bb4710b736f92b27
+Scan The Surroundings - Rocky Cliff Scan by Aman Bajwa
+https://sketchfab.com/3d-models/scan-the-surroundings-rocky-cliff-scan-ad7a07dc814f450b8611f3566172cef9
+Forest Leaves 04 by Rob Tuytel, CC0, supplies the measured 1.5 m needle detail.
+https://polyhaven.com/a/forest_leaves_04

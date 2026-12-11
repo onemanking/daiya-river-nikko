@@ -1,0 +1,11 @@
+The stone faces in diamond-color.webp were sampled from the supplied
+3-Photo-3.jpg, on the wall immediately west of the cascade. The faces were
+rectified and adjusted for local illumination. The chipped joints and their
+relief were reconstructed for a repeating surface.
+
+Both maps reuse mineral grain and fine relief from the project's pier-granite
+textures. The source scans are Granite Tile 03 by Charlotte Baglioni and
+Granite Wall by Dimitrios Savva, supplied by Poly Haven under CC0.
+https://polyhaven.com/a/granite_tile_03
+https://polyhaven.com/a/granite_wall
+https://polyhaven.com/license

@@ -1,0 +1,36 @@
+Stream by Paul (paul3uk)
+https://sketchfab.com/3d-models/stream-f285add7060941d39e135a2086158de9
+
+Scan of riverbed in a redwood forest by Sterling Crispin (sterlingcrispin)
+https://sketchfab.com/3d-models/scan-of-riverbed-in-a-redwood-forest-8fae45c22dd54882933c406d9354e22d
+
+Conifer Forest Scan by Per's Scan Collection
+https://sketchfab.com/3d-models/conifer-forest-scan-89f193fa863843288b5c15f5477ff3d3
+
+Decaying Logs on the Forest Floor by John Toeppen
+https://sketchfab.com/3d-models/decaying-logs-on-the-forest-floor-13efe215ea014ef9a92a7319f512d520
+
+Mossy Dead Tree On Forest Ground FREE by roxyjungle
+https://sketchfab.com/3d-models/mossy-dead-tree-on-forest-ground-free-917854fc26944f65bb4710b736f92b27
+
+Scan The Surroundings - Rocky Cliff Scan by Aman Bajwa
+https://sketchfab.com/3d-models/scan-the-surroundings-rocky-cliff-scan-ad7a07dc814f450b8611f3566172cef9
+
+All six surveys are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Two banks from the Hurst stream survey and the root-and-leaf slope from the
+California redwood survey were cropped and registered to the walkable gorge.
+The conifer survey contributes the needle-litter slope and root flares uphill
+of the east bank. Its tree bases are registered to the existing living trunks.
+The paired sycamore logs and their leaf beds occupy the shelf behind the east
+trunks. The mossy bole and registered cliff face flank the bridge terrace.
+The triangle meshes were simplified, the photographed surface colors adjusted
+for autumn daylight and the boundary triangles lowered into the local terrain.
+These stream reaches are scenic adaptations. Their coordinates are local to
+this environment.
+
+Forest Leaves 04 by Rob Tuytel, CC0. Mineral relief and forest-needle detail
+use metre-scale surface projections. The needle color detail and normals were
+packed in one texture from the 1.5 m measured swatch.
+https://polyhaven.com/a/forest_leaves_04

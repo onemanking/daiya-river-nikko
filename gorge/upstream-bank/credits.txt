@@ -1,0 +1,23 @@
+Upper bend rock and woodland surveys
+
+Rock Face 01 and 02 by Dario Barresi, Poly Haven, CC0
+https://polyhaven.com/a/rock_face_01
+https://polyhaven.com/a/rock_face_02
+
+Coast Land Rocks 03 by Rob Tuytel and Rico Cilliers, Poly Haven, CC0
+https://polyhaven.com/a/coast_land_rocks_03
+
+Coast Rocks 05 by Rob Tuytel, Poly Haven, CC0
+https://polyhaven.com/a/coast_rocks_05
+https://polyhaven.com/license
+
+Forest Floor and Forest Stump by stuff scanner, Creative Commons Attribution 4.0
+https://sketchfab.com/3d-models/b004fae3762c4376a215deb14dd3c30a
+https://sketchfab.com/3d-models/5b936d57b3494ba1b3563515368e260d
+
+Ground moss forest square 8k by 3dhdscan, Creative Commons Attribution 4.0
+https://sketchfab.com/3d-models/73f130b555d64befb727a6a89047de4d
+https://creativecommons.org/licenses/by/4.0/
+
+The surveys were simplified and placed in local coordinates. The scan boundaries
+blend into the grade at each placement. The forest scan atlases were combined.
